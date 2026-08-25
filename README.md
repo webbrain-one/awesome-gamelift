@@ -1,3 +1,5 @@
+
+
 Awesome GameLift [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 ===============
 
@@ -89,6 +91,7 @@ Archived
 
 Contributions are always welcome!
 Please read the [contribution guidelines](./CONTRIBUTING.md) first.
+This project also follows our [Code of Conduct](./CODE_OF_CONDUCT.md).
 
 ## License
 
